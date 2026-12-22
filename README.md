@@ -147,7 +147,7 @@ At Vault-Tec I built a Python/Scapy network scanner (ARP discovery, ICMP checks,
 
 | Degree | Institution | Years | CGPA |
 | --- | --- | --- | --- |
-| **MCA** | CHRIST (Deemed to be University), Bengaluru | 2025 – 2027 | 8.63 / 10 |
+| **MCA** | CHRIST (Deemed to be University), Bengaluru | 2025 – 2027 | 8.78 / 10 |
 | **BCA** | SRM Institute of Science and Technology, Chennai | 2022 – 2025 | 8.90 / 10 |
 
 <details>
